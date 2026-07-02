@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FrameTrail Image Gallery</title>
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="brand" href="#">FrameTrail</a>
+      <span class="project-label">Responsive Gallery</span>
+    </nav>
+
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Curated visual stories</p>
+      <h1 id="page-title">A clean image gallery for travel, food, and city moments.</h1>
+      <p class="intro-text">
+        Browse a small collection of realistic photos, filter by category, and open each image in a keyboard-friendly lightbox.
+      </p>
+    </section>
+  </header>
+
+  <main>
+    <section class="gallery-section" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Collection</p>
+          <h2 id="gallery-title">Featured Photos</h2>
+        </div>
+        <p class="result-count" aria-live="polite">Showing all images</p>
+      </div>
+
+      <div class="filter-bar" aria-label="Filter gallery by category">
+        <button class="filter-button active" type="button" data-filter="all">All</button>
+        <button class="filter-button" type="button" data-filter="nature">Nature</button>
+        <button class="filter-button" type="button" data-filter="architecture">Architecture</button>
+        <button class="filter-button" type="button" data-filter="food">Food</button>
+        <button class="filter-button" type="button" data-filter="travel">Travel</button>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card" data-category="nature">
+          <button class="image-button" type="button" aria-label="Open misty mountain valley image">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Misty mountain valley with green hills at sunrise" />
+            <span class="card-overlay"><span>Mountain Calm</span><small>Nature</small></span>
+          </button>
+        </article>
+
+        <article class="gallery-card" data-category="architecture">
+          <button class="image-button" type="button" aria-label="Open modern home exterior image">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80" alt="Modern home exterior surrounded by trees" />
+            <span class="card-overlay"><span>Quiet Residence</span><small>Architecture</small></span>
+          </button>
+        </article>
+
+        <article class="gallery-card" data-category="food">
+          <button class="image-button" type="button" aria-label="Open breakfast table image">
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=80" alt="Fresh breakfast spread with fruit, bread, and coffee on a table" />
+            <span class="card-overlay"><span>Weekend Table</span><small>Food</small></span>
+          </button>
+        </article>
+
+        <article class="gallery-card" data-category="travel">
+          <button class="image-button" type="button" aria-label="Open desert road trip image">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80" alt="Open road leading through a desert landscape under a dramatic sky" />
+            <span class="card-overlay"><span>Open Road</span><small>Travel</small></span>
+          </button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+    <div class="lightbox-panel">
+      <button class="lightbox-close" type="button" aria-label="Close image preview">&times;</button>
+      <button class="lightbox-nav previous" type="button" aria-label="View previous image">&#8249;</button>
+
+      <figure class="lightbox-content">
+        <img class="lightbox-image" src="" alt="" />
+        <figcaption>
+          <strong class="lightbox-title"></strong>
+          <span class="lightbox-category"></span>
+        </figcaption>
+      </figure>
+
+      <button class="lightbox-nav next" type="button" aria-label="View next image">&#8250;</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
